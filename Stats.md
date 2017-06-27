@@ -1,21 +1,4 @@
-
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="UTF-8">
-    <title>General Election Crawl Data</title>
-  <style>
-    table, th, td {
-      border: 1px solid black;
-      border-collapse: collapse;
-      justify-content: center;
-      padding-left: 15px;
-      padding-right: 15px;
-      text-align: center;
-    }
-  </style>
-  </head>
-  <body>
+ <body>
   <p><h1>General Election Crawl Data</h1></p>
   <p>
   <p><h3>Last run: 28/06/2017 at 07:16:36</h3></p>
